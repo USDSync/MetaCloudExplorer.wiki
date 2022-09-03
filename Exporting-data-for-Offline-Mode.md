@@ -7,7 +7,7 @@ You can export a file from your Azure account:
 2. Make sure the following fields are present in your view: NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION
 3. Click Export and export the data to CSV.
 
-*COST DATA - Cost data is appended to the All resources file in a new column call LMCOST
+*COST DATA - Cost data is appended to the All resources file in a new column called "LMCOST"
 sample data snippet:
 NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION,LMCOST
 webapp,App Service,webapp,West US 2,Subscription 1,49.47
