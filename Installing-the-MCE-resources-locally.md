@@ -17,6 +17,7 @@ Extract and upload the contents of the archive to your local omniverse://localho
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload2.png)
 
 Select the 3 folders from the archive
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload3.png)
 
 Wait for upload to complete
