@@ -20,9 +20,11 @@ Select the 3 folders from the archive
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload3.png)
 
 Wait for upload to complete
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload4.png)
 
 End result should look like this.
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload5.png)
 
 MCE contains a resource map, that maps azure resources to shapes in omniverse://localhost/MCE/3dIcons, omniverse://localhost/MCE/images, omniverse://localhost/MCE/NeonSigns
