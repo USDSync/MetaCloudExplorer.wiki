@@ -8,6 +8,7 @@ This wiki outlines the things you need to be most successful with MCE.
 * [MCE 2021.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
 * [MCE 2021.1.3](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.3)
 
+* [Install the 3D icons]
 * [Installing the Extension](https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-Extension)
 * Connecting to Azure
 * Importing Data from files
