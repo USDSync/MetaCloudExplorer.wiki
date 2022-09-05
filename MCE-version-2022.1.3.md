@@ -11,5 +11,3 @@
 **This version was created to enable Object / Info widgets, but using 2022.1.2 and 2022.1.3 causes azure-identity to fail due to:
 
 https://forums.developer.nvidia.com/t/pip-library-wont-load-in-2021-1-2/222719/3
-
-Use the 2022.1.3 release tag:
