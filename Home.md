@@ -1,4 +1,4 @@
-Meta Cloud Explorer (MCE) is a revolutionary new way to explore your cloud infrastructure.  Install the extension to Omniverse Code, connect your Azure infrastructure and explore your cloud!
+Meta Cloud Explorer (MCE) is a revolutionary new way to explore your cloud infrastructure.  Just install the extension to Omniverse Code, connect your Azure infrastructure and explore your cloud!  It's really that easy!
 
 This wiki outlines the things you need to be most successful with MCE.  
 
