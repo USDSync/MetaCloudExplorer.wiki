@@ -1,5 +1,3 @@
-# Meta Cloud Explorer 2022.1.3* 
-
 ## This version CANNOT CONNECT** to Azure's live resource management API to extract data for modeling.
 (live connection supported in MCE 2022.1.1)
 
