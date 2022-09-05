@@ -4,9 +4,8 @@ This wiki outlines the things you need to be most successful with MCE.
 
 * [Requirements](https://github.com/USDSync/MetaCloudExplorer/wiki/Technical-Requirements-(Azure))
 * Versions
-* 2021.1.1
-
-* 2021.1.2, 2021.1.3
+* [MCE 2021.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
+* [MCE 2021.1.3](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.3)
 
 * Configuration
 * Import Data
