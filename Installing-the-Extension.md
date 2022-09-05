@@ -16,10 +16,16 @@ Create a local folder "MCE" in your local Omniverse instance.
 Extract and upload the contents of the archive to your local omniverse://localhost/MCE/
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload2.png)
 
+Select the 3 folders from the archive
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload3.png)
 
+Wait for upload to complete
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload4.png)
 
+End result should look like this.
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload5.png)
 
+MCE contains a resource map, that maps azure resources to shapes in omniverse://localhost/MCE/3dIcons, omniverse://localhost/MCE/images, omniverse://localhost/MCE/NeonSigns
+
+You are now ready to download the extension!
 
