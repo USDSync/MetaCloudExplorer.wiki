@@ -14,5 +14,6 @@ The first step to connecting is to create an Azure AD application that MCE can u
 6. Open a subscription you want to view in MCE, Add an IAM role "Reader" for your new application.
 7. Enter the the values for TenantId, ClientId, SubscriptionId and Client Secret into the MCE Explorer UI.
 8. Click Connect, wait for your groups and resources to load, then choose a view!
-- Happy Meta Cloud Exploring!
+
+- Enjoy exploring your Cloud!
 
