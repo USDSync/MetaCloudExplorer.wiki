@@ -8,4 +8,4 @@ While I wish there was just 1 version, everything is still beta, as such, there 
 
 **Both versions work fine to use and demo the extension with sample data or data exported from your Azure Instance.**
 
-The only difference is if the live Azure API connection works or not.  
+So, if you are just looking to check out the sample data and don't care about the live API right now, install the latest version!
