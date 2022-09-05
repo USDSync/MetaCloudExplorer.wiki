@@ -8,8 +8,9 @@ This wiki outlines the things you need to be most successful with MCE.
 * [MCE 2021.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
 * [MCE 2021.1.3](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.3)
 
-* Configuration
-* Import Data
-* Usage
+* Installing the Extension
+* Connecting to Azure
+* Importing Data from files
+* Extension Usage
 * Issues
 * Contributing
