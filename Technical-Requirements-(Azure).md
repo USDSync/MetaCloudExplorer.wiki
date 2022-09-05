@@ -1,5 +1,3 @@
-Meta Cloud Explorer - Cloud infrastructure scene authoring extension
-
 Technical Requirements:
 
 * Omniverse Code 2022.1.1 (Only supported version currently) - https://www.nvidia.com/en-us/omniverse/
