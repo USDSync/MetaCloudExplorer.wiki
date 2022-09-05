@@ -1,13 +1,17 @@
-Meta Cloud Explorer 2022.1.3* is compatible with Omniverse code 2022.1.2, 2022.1.2
+# Meta Cloud Explorer 2022.1.3* 
 
-## This version CANNOT CONNECT to Azure's live resource management API to extract data for modeling.
+## This version CANNOT CONNECT** to Azure's live resource management API to extract data for modeling.
 (live connection supported in MCE 2022.1.1)
 
 - This version requires the Omni.Viewport.Utility extension be installed.
 - This version works fine with sample data and offline data files.
 - This version enables resource Object / Info widgets! 
 - This version will become the main branch once 2021.1.3+ supports the azure-identity library.
-- This version was created to enable Object / Info widgets, but using 2022.1.2 and 2022.1.3 don't support azure-identity due to:
+
+*Compatible with Omniverse code 2022.1.2, 2022.1.2
+
+**This version was created to enable Object / Info widgets, but using 2022.1.2 and 2022.1.3 causes azure-identity to fail due to:
+
 https://forums.developer.nvidia.com/t/pip-library-wont-load-in-2021-1-2/222719/3
 
 Use the 2022.1.3 release tag:
