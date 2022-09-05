@@ -1,4 +1,4 @@
-## This version CANNOT CONNECT** to Azure's live resource management API to extract data for modeling.
+## This version CANNOT CONNECT** to Azure's live Resource Management API!
 (live connection supported in MCE 2022.1.1)
 
 - This version requires the Omni.Viewport.Utility extension be installed.
