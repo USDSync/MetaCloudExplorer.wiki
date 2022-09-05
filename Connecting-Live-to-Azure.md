@@ -1,7 +1,7 @@
-**Meta Cloud Explorer (MCE)** can connect to your Azure Infrastructure and render details about your cloud infrastructure in the Omniverse.
+**Meta Cloud Explorer (MCE)** can connect to your Azure Infrastructure and get data about your cloud infrastructure to display in the Omniverse.
 (currently working only in MCE 2022.1.1)
 
-The first step to making this happen is to create an Azure AD application that MCE can use to connect to Azure.
+The first step to connecting is to create an Azure AD application that MCE can use to connect to Azure.
 
 ## Create an Azure AD Application
 
