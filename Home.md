@@ -2,7 +2,7 @@ Meta Cloud Explorer is a revolutionary new way to explore your cloud infrastruct
 
 This wiki outlines the things you need to be most successful with MCE.  
 
-* [Requirements](https://github.com/USDSync/MetaCloudExplorer/wiki/Technical-Requirements-(Azure))
+* [Technical Requirements](https://github.com/USDSync/MetaCloudExplorer/wiki/Technical-Requirements-(Azure))
 
 ### Versions
 * [MCE 2021.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
