@@ -31,4 +31,4 @@ End result should look like this.
 MCE contains a resource map, that maps azure resources to shapes in omniverse://localhost/MCE/3dIcons, omniverse://localhost/MCE/images, omniverse://localhost/MCE/NeonSigns
 
 You are now ready to download the extension!
-(Installing the Extension)[https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-Extension]
+![Installing the Extension](https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-Extension)
