@@ -1,4 +1,4 @@
-There are 2 versions of the extension available:
+While I wish there was just 1 version, everything is still beta, as such, there are currently 2 versions.
 
 [MCE 2022.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
 - Works with live Azure API, but doesn't have object/widget info feature.
