@@ -47,13 +47,11 @@ While the context is obviously a bit different and MCE does not replace these to
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/google_cloud_ui.png)
 
 ### I just want to see ALL MY INFRASTRUCUTRE, in ONE PLACE, RIGHT NOW!
-
-### Meta Cloud Explorer Extension in Omniverse!
-![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/resourcegroups.png)
-
 I don't want to just look at a resource group at a time all the time.  I don't want to endlessly filter lists or search for things. I don't always want to just look at diagrams or templates or the code that built this infrastructure, I JUST WANT TO SEE IT!  In one place, like it's a place I could go and if its virtual, be able to rearrange it instantly!  
 
-I rest my case, may I present Meta Cloud Explorer.. :)
+I rest my case, may I present **Meta Cloud Explorer**!! :)
+### Meta Cloud Explorer Extension in Omniverse!
+![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/resourcegroups.png)
 
 MCE even works in Omniverse XR!  Just save your USD scene and open it in Omniverse XR, strap on your VR headset and immerse yourself inside your cloud.  The future is here and it's time you have a tool that lets you quickly understand your cloud infrastructure, costs and resources distribution.
 
