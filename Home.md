@@ -1,1 +1,21 @@
-Welcome to the MetaCloudExplorer wiki!
+Meta Cloud Explorer (MCE) is a revolutionary new way to explore your cloud infrastructure.  Just install the extension to Omniverse Code, connect your Azure infrastructure and explore your cloud!  It's really that easy!
+
+This wiki outlines the things you need to be most successful with MCE.  
+
+* [Technical Requirements](https://github.com/USDSync/MetaCloudExplorer/wiki/Technical-Requirements-(Azure))
+
+### Versions
+* [MCE 2021.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
+* [MCE 2021.1.3](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.3)
+### Installation
+* [Install the 3D icons](https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-MCE-resources-locally)
+* [Installing the Extension](https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-Extension)
+### Configuration
+* Connecting to Azure
+* Importing Data from files
+### Usage
+* Extension Usage
+### Help
+* Known Issues
+* Issues
+* Contributing
