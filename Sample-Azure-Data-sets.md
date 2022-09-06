@@ -13,9 +13,12 @@ Once the Extension is loaded and docked, open the "Import Offline Files" section
 ## Load Large Company
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0af859870f9f26ab60f8e920466b9867fd6e0fc5/exts/meta.cloud.explorer.azure/data/resources/mce_large_groups.png)
 
-## The Observation Deck
+## The Observation Deck!
 The Small Company dataset includes "The Observation Deck" 
 This is the place to don your black leather jacket, sit in the NVIDIA green chair and observe your cloud!
+
+![Observation deck](https://github.com/USDSync/MetaCloudExplorer/blob/dea188586a52dda1f648a0a5a38f63da67027df0/exts/meta.cloud.explorer.azure/data/resources/mce_observation_deck.png)
+
 Cause, ya know, you've gotta have a black leather jacket in the Omniverse!
 
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/dea188586a52dda1f648a0a5a38f63da67027df0/exts/meta.cloud.explorer.azure/data/resources/black_jacket.png)
