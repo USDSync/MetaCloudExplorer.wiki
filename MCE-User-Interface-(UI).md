@@ -1,6 +1,8 @@
-The MCE UI provides several options to help visualize your cloud infrastructure.  One of the key features of MCE is enabling you to view your cloud resources in a new way.  MCE was designed to provide "real insight", we aren't just rendering pretty shapes. 
+The MCE UI provides several options to help visualize your cloud infrastructure.  
+One of the key features of MCE is enabling you to view your cloud resources in a new way.  
+MCE was designed to provide "real insight", we aren't just rendering pretty shapes. 
 
-To provide insights. your resources and groups are aggregated in 4 different ways:
+To provide insightful information, your cloud resources and groups are aggregated, counted, and summed in 4 different ways:
 
 ### VIEWS
 * BY GROUP
@@ -12,13 +14,13 @@ Resources counts, costs, types, locations are counted and summed by each of thes
 
 By easily being able to explore your resources, you gain insights to drive better infrastructure, optimized resources, reduced costs, and breakthrough customer experiences!  
 
-Within the context of the 4 Views, you can arrange these groups in a variety of ways, depending on what makes most sense to you.
+Within the context of these 4 Views, you can arrange these groups in a variety of ways, depending on what makes most sense to you.  Insight is gained by seeing your data in various contexts.  Being able to easily switch contexts helps further those insights into your infrastructure.
 
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/dd78a3ef57cd43944346fa6dc45705ee0e4d98c7/exts/meta.cloud.explorer.azure/data/resources/mce_ui_views_scenes.png)
 
 The MCE Scene Composition options let you customize the generation of your scene.  Complex design scenarios can be driven by the simple inputs provided.  
 
-Several Quickstarts have been prepared to make scenes composition easier.
+Several Quickstarts have been provided to make scenes composition easier.
 
 ### Quickstarts - Starter Scenes
 
@@ -27,8 +29,7 @@ Several Quickstarts have been prepared to make scenes composition easier.
 * SYMMETRIC - Builds a Tower X Groups x Y Groups x Z Groups (Default x4-y4-z40)
 * BIN PACKER - No longer uses the Group X, Y, Z settings, instead uses a "bin packing algorithm" to pack non-symmetric the groups together
 
-
-
+** Depending on your data, the quickstarts might not suffice.  Larger infrastructure groupings might require manual design options.
 
 ### Scene Composition Options
 * Object Scale - A multiplication factor used to increase the size of the groups and the resources created.
@@ -61,7 +62,7 @@ Background images for each grouped combination from your dataset are pre-generat
 
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/1701522712d043c97980cb013f5fd46fa031da33/exts/meta.cloud.explorer.azure/data/resources/mce_ui_temp_images.png)
 
-Images are stored on the local filesystem in the extension folder under the \temp directory.  You can delete these images at anytime, the extension will automatically regenerate them according to the selected background base images and the costs thresholds.   Images are automatically refreshed after 30 days.
+Images are stored on the local filesystem in the extension folder under the \temp directory.  You can delete these images at anytime, the extension will automatically regenerate them according to the selected background base images and the costs thresholds.   Images are automatically refreshed after 30 days.  If you want to delete them, pull the repo again to save time re-generating 600 sample images!
 
 ### Groups on Axis
 
