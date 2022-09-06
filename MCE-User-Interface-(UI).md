@@ -18,6 +18,10 @@ Within the context of these 4 Views, you can arrange these groups in a variety o
 
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/dd78a3ef57cd43944346fa6dc45705ee0e4d98c7/exts/meta.cloud.explorer.azure/data/resources/mce_ui_views_scenes.png)
 
+**"Clear Stage"** does just that, clearing everything on the stage.
+**"Show Hide/Costs"** Flips a switch to show costs everywhere, or hide them.
+**"Select all Groups"** makes it easier to select the group prims to make bulk changes.
+
 The MCE Scene Composition options let you customize the generation of your scene.  Complex design scenarios can be driven by the simple inputs provided.  
 
 Several Quickstarts have been provided to make scenes composition easier.
