@@ -10,7 +10,10 @@ Infrastructure is now managed just like code, in Source Control and connected to
 
 Existing Web based UIs suffer from "focusing on small groups of trees" which makes it hard to "see the forest" in this context.
 
-There is no shortage of "Infrastructure diagram generation" tools that can produce 2d representations of your cloud infrastructure.  Visio, Lucid and other cloud based diagramming tools help architects manage and understand cloud infrastructure design and architecture.  Many diagrams are still manually maintained and time-consuming. 
+There is no shortage of "Infrastructure diagram generation" tools that can produce 2d representations of your cloud infrastructure.  Visio, Lucid Scale and other cloud based diagramming tools help architects manage and understand cloud infrastructure design and architecture.  Many diagrams are still manually maintained and time-consuming. 
+
+Lucid Scale lets you generate a model from your cloud infrastructure like this:
+![Current state of 2D diagrams](https://d15shllkswkct0.cloudfront.net/wp-content/blogs.dir/1/files/2021/10/lucidscale-overview.png)
 
 ### NVIDIA Omniverse and USD Universal Scene Description
 
@@ -22,7 +25,7 @@ As Meta Cloud Explorer matures, it will help you travel through time, see infras
 In version 1.0 of Meta Cloud Explorer, we've just began to bridge the gap between cloud infrastructure and the metaverse.  There is so much that can be done in this new context!  v1.0 provides a read-only view of your cloud infrastructure and gives you an easy to use toolbox to create a simulated world that represents your cloud.
 
 Future versions will let you create infrastructure from template libraries, learn about new architecture techniques and simulate design changes.
-USDSync.com aims to create a SaaS based AzureverseAsAService, where we can host your "Azureverse" live and in sync with your real cloud 24x7.
+USDSync.com aims to create a SaaS based "AzureverseAsAService", where we can host your "Azureverse" live and in sync with your real cloud 24x7.
 No more scene composition and design, USDSync.com can host these resources and keep them in sync automatically.
 
 ### The right tool for the right job
@@ -30,6 +33,7 @@ No more scene composition and design, USDSync.com can host these resources and k
 Have you ever tried to cleanup your hard drive?  Windows File Explorer suffers from the same problem as the Azure, AWS and GCP UI portals.  You are always in just one folder, or just one group or just one project, it's really hard just to understand the scale of the whole thing!
 
 Want to understand "Whats taking up space on your hard disk?"...  Good luck... Yes, you can right click on every folder and view usage, but it's just not as easy as it should be! - We just keep running out of space and adding bigger and bigger hard drives! Ever used WinDirStat?
+
 WinDirStat is a free program that shows visually what is taking up space on your hard drive allowing you to gain insights that windows just doesn't provide.  Once it has scanned your drive it visually shows you all the files on your disk, in a bin-packed graph.  This graph allows you to easily see and understand what files and folders are taking up the space on your disk.  Look what a simple change in context does for you?!?!
 
 ![MCE is like the WinDirStat of Cloud Infrastructure](https://github.com/USDSync/MetaCloudExplorer/blob/ab0d10ca2035e5db79b426425c54b79eb70ad4d9/exts/meta.cloud.explorer.azure/data/resources/windirstat.png)
