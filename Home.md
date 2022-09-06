@@ -16,10 +16,10 @@ This wiki outlines the things you need to be most successful with MCE.
 ### Configuration
 * [Connecting Live to Azure](https://github.com/USDSync/MetaCloudExplorer/wiki/Connecting-Live-to-Azure)
 * [Exporting Data from Azure](https://github.com/USDSync/MetaCloudExplorer/wiki/Exporting-data-for-Offline-Mode)
-* Importing Data files
+* [Importing Data files](https://github.com/USDSync/MetaCloudExplorer/wiki/Import-Data-from-Exported-files)
 ### Usage
-* Extension Usage
+* [How to use Meta Cloud Explorer](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-User-Interface-(UI))
 ### Help
-* Known Issues
-* Issues
-* Contributing
+* Known Issues - Known Issues that exist
+* Issues List - https://github.com/USDSync/MetaCloudExplorer/issues
+* Contributing - Want to help?
