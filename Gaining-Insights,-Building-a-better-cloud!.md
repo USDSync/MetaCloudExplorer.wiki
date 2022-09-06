@@ -22,6 +22,15 @@ Future versions will let you create infrastructure from template libraries, lear
 USDSync.com aims to create a SaaS based AzureverseAsAService, where we can host your "Azureverse" live and in sync with your real cloud 24x7.
 No more scene composition and design, USDSync.com can host these resources and keep them in sync automatically.
 
+Have you ever tried to cleanup your harddrive?  Windows File Explorer suffers from the same problem as the Azure, AWS and GCP UI portals.  You are always in just one folder, or just one group or just one project, it's really hard just to understand the scale of the whole thing!
+
+Want to understand "Whats taking up space on your hard disk?"...  Good luck... Yes, you can right click on every folder and view usage, but it's just not as easy as it should be! - We just keep running out of space and adding bigger and bigger hard drives! Ever used WinDirStat?
+WinDirStat is a free program that shows visually what is taking up space on your hard drive allowing you to gain insights that windows just doesn't provide.  Once it has scanned your drive it visually shows you all the files on your disk, in a bin-packed graph.  This graph allows you to easily see and understand what files and folders are taking up the space on your disk.  Look what a simple change in context does for you?!?!
+
+https://github.com/USDSync/MetaCloudExplorer/blob/ab0d10ca2035e5db79b426425c54b79eb70ad4d9/exts/meta.cloud.explorer.azure/data/resources/windirstat.png
+
+Think of MCE as the "WinDirStat" of your Azure,. AWS, GCP cloud infrastructure..  just another tool, but wow, the instant insights, change in context, really helps sometimes.  I honestly don't know how you would figure out whats taking up space on your hard disk without a tool like WinDirStat.
+
 Look at the difference between looking at your infrastructure in Azure, AWS or GCP, vs looking at it in MCE!
 While the context is obviously a bit different and MCE does not replace these tools at all, you can immediately gain insight!
 
