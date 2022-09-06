@@ -1,3 +1,5 @@
+### What does the future hold?
+
 The Metaverse is just getting started.  Apple plans to release thier first VR headset very soon, Meta is about to release thier new Oculus headset.
 
 The true power of the metaverse lies in it's ability to let us experience things in new ways.  
