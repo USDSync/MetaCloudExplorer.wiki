@@ -40,7 +40,7 @@ While the context is obviously a bit different and MCE does not replace these to
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/aws_services_list.png)
 ### GCP Portal
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/google_cloud_ui.png)
-### MCE Extension in Omniverse
+### Meta Cloud Explorer Extension in Omniverse!
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/resourcegroups.png)
 
 MCE even works with Omniverse XR!  Just save your USD scene and open it in Omniverse XR, strap on your VR headset and immerse yourself inside your cloud.
