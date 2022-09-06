@@ -76,16 +76,18 @@ The Groups on Axis settings lets you specify how many groups to create on the X 
 
 * Groups on X Axis
   * Group Count - The number of groups to create on the X Axis
-  * Distance - The distance between the groups on the X Axis
+  * Distance - The distance between the groups on the X Axis*
   * Randomness - A random multiplier to add some noise
 * Groups on Y Axis
   * Group Count - The number of groups to create on the Y Axis
-  * Distance - The distance between the groups on the Y Axis
+  * Distance - The distance between the groups on the Y Axis*
   * Randomness - A random multiplier to add some noise
 * Groups on Z Axis
   * Group Count - The number of groups to create on the Z Axis
-  * Distance - The distance between the groups on the Z Axis
+  * Distance - The distance between the groups on the Z Axis*
   * Randomness - A random multiplier to add some noise
+
+** On the X and Y Axis, Distance means the distance between the "Center points" of each group, NOT the padding between them.  Using Symmetric or variable sized planes makes entering a fixed distance challenging.  The Bin-Packer algorithm was added to help work around these challenges and build the scene in a different way.
 
 ### Cloud API Connection
 [Connecting Live to Azure](https://github.com/USDSync/MetaCloudExplorer/wiki/Connecting-Live-to-Azure)
