@@ -20,7 +20,7 @@ In the future imagine being able to:
 Hopefully others will see the vision and can contribute to MCE to help grow to other clouds and new horizons!
 The sky is the limit!  (Hey, aren't skies full of clouds ???)
 
-To the Metaverse and beyond!!!
+**To the Metaverse and beyond!!!**
 
 
 
