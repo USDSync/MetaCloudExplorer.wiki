@@ -1,9 +1,8 @@
-The Meta Cloud Explorer extension is easy to install in Omniverse code.  
+The Meta Cloud Explorer extension is easy to install in Omniverse code, through the build in Extension system.  
 
 ### Azure 3D Icon Library
-MCE utilizes a set of Azure 3D icons. The icon set is too large to store here in Github.
-
-Download the icon library here, extract it locally, and upload the files to your local omniverse server.
+MCE utilizes a set of Azure 3D icons. The icon set is too large to store here in Github. 
+You will need to download the icon library, extract it locally, and upload the files to your local omniverse server.
 
 Azure 3D Objects
 The Azure 3D Icon set is a derivative work, created by several artists to help bring the needed visual context into the Meta Cloud Explorer. The application code includes an Object Resource Map that maps Azure Objects to their corresponding 3D object assets. By default these can use Cubes or other primitive shapes. see: exts/meta.cloud.explorer.azure/meta/cloud/explorer/azure/azure_resource_map.py
