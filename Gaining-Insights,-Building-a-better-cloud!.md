@@ -2,19 +2,20 @@ The whole point of Meta Cloud Explorer (MCE) is to let you experience your cloud
 
 A Metaverse is just a 3D space you can customize and share, or even visit it with other people.  The ability to experience a virtual place with others opens up a world of possibility for training, knowledge sharing and helping others to understand technology.   
 
-Azure, AWS, GCP are massive in reach, with millions of customers, and probably billions of pieces of infrastructure, it's a lot to manage.
-Cloud Architects have many tools to help manage the complexity and risk of managing cloud operations, infrastructure and deployments at scale.
+Cloud Infrastructure 2023 +
 
-Infrastructure is now managed just like code, with powerful Cloud Orchestration software like Cloud Formation, Terraform, Bicep, and more giving Cloud Architects, Engineers and Developers even more powerful tools to help scale and manage the cloud.
+Azure, AWS, GCP are massive in reach, with millions of customers, and probably billions of pieces of infrastructure, it's a lot for cloud architect, infrastructure and SRE engineers manage.  Cloud Architects have many tools to help manage the complexity and risk of managing cloud operations, infrastructure and deployments at scale.
 
-Existing Web based UIs suffer from "focusing on small groups of trees" and you can't really "see the forest" in this context.
+Infrastructure is now managed just like code, in Source Control and connected to powerful Cloud Orchestration software like Cloud Formation, Terraform, Bicep and others, giving Cloud Architects, Engineers and Developers even more powerful tools to help scale and manage the cloud.
 
-There is no shortage of "Infrastructure diagram generation" tools that can produce 2d representations of your cloud infrastructure.  Visio, Lucid and other cloud based diagramming tools help architects manage and understand cloud infrastructure design and architecture.
+Existing Web based UIs suffer from "focusing on small groups of trees" which makes it hard to "see the forest" in this context.
 
-Meta Cloud Explorer doesn't replace any of these tools.  It is a new tool, a new way to see and understand your cloud infrastructure at scale.
+There is no shortage of "Infrastructure diagram generation" tools that can produce 2d representations of your cloud infrastructure.  Visio, Lucid and other cloud based diagramming tools help architects manage and understand cloud infrastructure design and architecture.  Many diagrams are still manually maintained and time-consuming. 
 
-Thanks to the power of NVIDIA's Omniverse, we can now create a real-time, photo realistic, environment, modeled directly from your cloud infrastructure!
-As Meta Cloud Explorer matures, it will help you travel through time, see infrastructure differences and configurations in new ways.
+Meta Cloud Explorer doesn't replace any of these tools, It's a new tool, a new way to see, understand and experience your cloud infrastructure at scale.
+
+Thanks to the power of NVIDIA's Omniverse, we can now create real-time, photo realistic environments modeled directly from your cloud infrastructure!
+As Meta Cloud Explorer matures, it will help you travel through time, see infrastructure differences and configurations in new ways, even create entirely new architectures.  The power to visualize networks, network traffic and "the edge" can help engineers understand cloud security, endpoints and vulnerabilities. 
 
 In version 1.0 of Meta Cloud Explorer, we've just began to bridge the gap between cloud infrastructure and the metaverse.  There is so much that can be done in this new context!  v1.0 provides a read-only view of your cloud infrastructure and gives you an easy to use toolbox to create a simulated world that represents your cloud.
 
@@ -22,7 +23,7 @@ Future versions will let you create infrastructure from template libraries, lear
 USDSync.com aims to create a SaaS based AzureverseAsAService, where we can host your "Azureverse" live and in sync with your real cloud 24x7.
 No more scene composition and design, USDSync.com can host these resources and keep them in sync automatically.
 
-Have you ever tried to cleanup your harddrive?  Windows File Explorer suffers from the same problem as the Azure, AWS and GCP UI portals.  You are always in just one folder, or just one group or just one project, it's really hard just to understand the scale of the whole thing!
+Have you ever tried to cleanup your hard drive?  Windows File Explorer suffers from the same problem as the Azure, AWS and GCP UI portals.  You are always in just one folder, or just one group or just one project, it's really hard just to understand the scale of the whole thing!
 
 Want to understand "Whats taking up space on your hard disk?"...  Good luck... Yes, you can right click on every folder and view usage, but it's just not as easy as it should be! - We just keep running out of space and adding bigger and bigger hard drives! Ever used WinDirStat?
 WinDirStat is a free program that shows visually what is taking up space on your hard drive allowing you to gain insights that windows just doesn't provide.  Once it has scanned your drive it visually shows you all the files on your disk, in a bin-packed graph.  This graph allows you to easily see and understand what files and folders are taking up the space on your disk.  Look what a simple change in context does for you?!?!
