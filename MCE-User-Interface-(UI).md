@@ -56,7 +56,7 @@ In this case, we've detected that your groups will overlap, but you can fix them
 
 ### Group Images
 
-MCE provides a way to use custom background images for your scene and to use different backgrounds based on a cost threshold.  
+MCE provides a way to use custom background images for your scene and to use different backgrounds based on a cost threshold.  By default green represents low cost, blue mid-cost and red-high cost.  This helps you visually see the costs of each grouping without much effort..
 
 The image defaults:
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/dd78a3ef57cd43944346fa6dc45705ee0e4d98c7/exts/meta.cloud.explorer.azure/data/resources/mce_ui_grid_defaults.png)
