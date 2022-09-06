@@ -18,5 +18,6 @@ Once you have decided which version of the extension to install.
 
 7. Dock the extension somewhere and you are ready to try it out!
 
+![Dock the Meta Cloud Explorer UI](https://github.com/USDSync/MetaCloudExplorer/blob/33144f948edbd9ca977fea94496f5cef427888de/exts/meta.cloud.explorer.azure/data/resources/docking_ext.png)
 
 
