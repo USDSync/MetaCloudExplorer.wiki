@@ -1,4 +1,4 @@
-The whole point of MCE is to let you experience your cloud infrastructure in a new way.  The Metaverse is here, it means a lot of different things, but one of the key tenants of the Metaverse is to be able to experience new things, or to experience existing things in a different or new contexts.
+The whole point of Meta Cloud Explorer (MCE) is to let you experience your cloud infrastructure in a new way.  The Metaverse is here, it means a lot of different things, but one of the key tenants of the Metaverse is to be able to experience new things, or to experience existing things in a different or new contexts.
 
 A Metaverse is just a 3D space you can customize and share, or even visit it with other people.  The ability to experience a virtual place with others opens up a world of possibility for training, knowledge sharing and helping others to understand technology.   
 
