@@ -23,7 +23,9 @@ Within the context of these 4 Views, you can arrange these groups in a variety o
 **"Select all Groups"** makes it easier to select the group prims to make bulk changes.
 
 With Costs enabled, each group's plane image is updated to reflect the monthly cost of the resources in each aggregated grouping.
-You can visually see which groups cost more just looking at the stage.  Red are most expensive, purplish are mid-cost and green are low cost.
+You can visually see which groups cost more just looking at the stage.  
+
+Check out this sample render, Costs are easy to see, Red are most expensive, purplish are mid-cost and green are low cost.
 
 ![Group Cost background colors](https://github.com/USDSync/MetaCloudExplorer/blob/bb6bf1a7784b3d9ff1d1ce4f051c79b60a5ae376/exts/meta.cloud.explorer.azure/data/resources/mce_ui_planes_cost.png)
 
