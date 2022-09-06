@@ -9,8 +9,11 @@ You can export a file from your Azure account:
 
 *COST DATA - Cost data is appended to the All resources file in a new column called "LMCOST"
 sample data snippet:
+
 NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION,LMCOST
+
 webapp,App Service,webapp,West US 2,Subscription 1,49.47
+
 webapp-api,App Service,webapp,West US 2,Subscription 1,49.47
 
 ### Resource Groups File
