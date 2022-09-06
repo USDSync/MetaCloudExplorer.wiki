@@ -27,7 +27,7 @@ Have you ever tried to cleanup your harddrive?  Windows File Explorer suffers fr
 Want to understand "Whats taking up space on your hard disk?"...  Good luck... Yes, you can right click on every folder and view usage, but it's just not as easy as it should be! - We just keep running out of space and adding bigger and bigger hard drives! Ever used WinDirStat?
 WinDirStat is a free program that shows visually what is taking up space on your hard drive allowing you to gain insights that windows just doesn't provide.  Once it has scanned your drive it visually shows you all the files on your disk, in a bin-packed graph.  This graph allows you to easily see and understand what files and folders are taking up the space on your disk.  Look what a simple change in context does for you?!?!
 
-https://github.com/USDSync/MetaCloudExplorer/blob/ab0d10ca2035e5db79b426425c54b79eb70ad4d9/exts/meta.cloud.explorer.azure/data/resources/windirstat.png
+![MCE is like the WinDirStat of Cloud Infrastructure](https://github.com/USDSync/MetaCloudExplorer/blob/ab0d10ca2035e5db79b426425c54b79eb70ad4d9/exts/meta.cloud.explorer.azure/data/resources/windirstat.png)
 
 Think of MCE as the "WinDirStat" of your Azure,. AWS, GCP cloud infrastructure..  just another tool, but wow, the instant insights, change in context, really helps sometimes.  I honestly don't know how you would figure out whats taking up space on your hard disk without a tool like WinDirStat.
 
