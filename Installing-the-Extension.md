@@ -13,6 +13,7 @@ Once you have decided which version of the extension to install.
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/install-extension.png)
 
 6: Meta Cloud Explorer gets added as a menu item:
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/menuitem.png)
 
 7. Dock the extension somewhere and you are ready to try it out!
