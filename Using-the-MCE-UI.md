@@ -1,0 +1,83 @@
+The MCE UI provides several options to help visualize your cloud infrastructure.  One of the key features of MCE is enabling you to view your cloud resources in a new way.  MCE was designed to provide "real insight", we aren't just rendering pretty shapes. 
+
+To provide insights. your resources and groups are aggregated in 4 different ways:
+
+### VIEWS
+* BY GROUP
+* BY TYPE
+* BY LOCATION
+* BY SUBSCRIPTION
+
+Resources counts, costs, types, locations are counted and summed by each of these metrics.  
+
+By easily being able to explore your resources, you gain insights to drive better infrastructure, optimized resources, reduced costs, and breakthrough customer experiences!  
+
+Within the context of the 4 Views, you can arrange these groups in a variety of ways, depending on what makes most sense to you.
+
+![](https://github.com/USDSync/MetaCloudExplorer/blob/dd78a3ef57cd43944346fa6dc45705ee0e4d98c7/exts/meta.cloud.explorer.azure/data/resources/mce_ui_views_scenes.png)
+
+The MCE Scene Composition options let you customize the generation of your scene.  Complex design scenarios can be driven by the simple inputs provided.  
+
+Several Quickstarts have been prepared to make scenes composition easier.
+
+### Quickstarts - Starter Scenes
+
+* TOWER - Builds a Tower X Groups x Y Groups x Z Groups (Default x4-y4-z40)
+* ISLANDS - Builds Groups in Islands X Groups x Y Groups x Z Groups (Default x20-y4-z4)
+* SYMMETRIC - Builds a Tower X Groups x Y Groups x Z Groups (Default x4-y4-z40)
+* BIN PACKER - No longer uses the Group X, Y, Z settings, instead uses a "bin packing algorithm" to pack non-symmetric the groups together
+
+
+
+
+### Scene Composition Options
+* Object Scale - A multiplication factor used to increase the size of the groups and the resources created.
+* Use Symmetric groups? 
+  * Yes, Set all the groups to the same size as the largest group.
+  * No, Let the groups be sized based on the number of resources in it.
+* Use Bin Packing?
+  * Yes, Pack the groups into as tight a space as possible by expanding down, then right, down, then right, infinitely..
+  * No, Use the Groups on X, Y, Z Axis settings instead
+
+### Group Images
+
+MCE provides a way to use custom background images for your scene and to use different backgrounds based on a cost threshold.  
+
+The image defaults:
+![](https://github.com/USDSync/MetaCloudExplorer/blob/dd78a3ef57cd43944346fa6dc45705ee0e4d98c7/exts/meta.cloud.explorer.azure/data/resources/mce_ui_grid_defaults.png)
+
+You can update these images by choosing your own, Select 3 different background images to use for the groups:
+![](https://github.com/USDSync/MetaCloudExplorer/blob/1701522712d043c97980cb013f5fd46fa031da33/exts/meta.cloud.explorer.azure/data/resources/mce_ui_choose_bg_images.png)
+
+Low, Medium and High costs are set in code to <$500 Low, < $1500 Mid and > $1500 High - in a future version this will become configurable.  
+
+You can also change the cost thresholds used in the code:
+See code, data_manager.py line 245-249 
+
+![](https://github.com/USDSync/MetaCloudExplorer/blob/c7f0c593801f3d284fc8665c81768dd8a90ef87a/exts/meta.cloud.explorer.azure/data/resources/datamanger_code_cost.png)
+
+### Background Image Generation
+Background images for each grouped combination from your dataset are pre-generated to save time when changing views in the UI.  It takes a bit of time to copy the base to a new image, and draw group and cost text on the image with python.
+
+![](https://github.com/USDSync/MetaCloudExplorer/blob/1701522712d043c97980cb013f5fd46fa031da33/exts/meta.cloud.explorer.azure/data/resources/mce_ui_temp_images.png)
+
+Images are stored on the local filesystem in the extension folder under the \temp directory.  You can delete these images at anytime, the extension will automatically regenerate them according to the selected background base images and the costs thresholds.   Images are automatically refreshed after 30 days.
+
+### Groups on Axis
+
+The Groups on Axis settings lets you specify how many groups to create on the X Axis, the Y axis and the Z axis.  You can also specify how far apart you want those groups to be on the X, Y, Z axis as well.   Each group of settings also lets you add a randomness multiplier to add a bit of randomness to the created scene if desired.
+
+* Groups on X Axis
+  * Group Count - The number of groups to create on the X Axis
+  * Distance - The distance between the groups on the X Axis
+  * Randomness - A random multiplier to add some noise
+* Groups on Y Axis
+  * Group Count - The number of groups to create on the Y Axis
+  * Distance - The distance between the groups on the Y Axis
+  * Randomness - A random multiplier to add some noise
+* Groups on Z Axis
+  * Group Count - The number of groups to create on the Z Axis
+  * Distance - The distance between the groups on the Z Axis
+  * Randomness - A random multiplier to add some noise
+
+
