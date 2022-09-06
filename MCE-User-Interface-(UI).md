@@ -85,4 +85,14 @@ The Groups on Axis settings lets you specify how many groups to create on the X 
   * Distance - The distance between the groups on the Z Axis
   * Randomness - A random multiplier to add some noise
 
+### Cloud API Connection
+[Connecting Live to Azure](https://github.com/USDSync/MetaCloudExplorer/wiki/Connecting-Live-to-Azure)
+
+### Import Offline Files
+Import Exported Azure data files or load sample company and resources data
+[Import Data](https://github.com/USDSync/MetaCloudExplorer/wiki/Import-Data-from-Exported-files)
+
+### About
+Info and links for MCE Docs, Code and Help
+
 
