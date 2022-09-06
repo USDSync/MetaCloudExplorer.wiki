@@ -18,8 +18,16 @@ Resource Groups File
 2. Make sure the following fields are present in your view: NAME,SUBSCRIPTION,LOCATION
 3. Click Export and export the data to CSV.
 
-
 These 2 files are used to import data into the MCE and model your Cloud Infrastructure.
 
 Launch the extension and choose "Import Offline Files" 
 Then select the path for your CSV files and Import Data Files.
+
+### *A note about Costs data
+Accessing historical costs data in Azure requires additional permissions, and processing cost data exports is not currently supported.
+
+Once you have exported your resources file, you can manually add the LMCOST column and enter the cost for each resource.
+Look for full, automatic costs integration in a future version of MCE!
+
+
+
