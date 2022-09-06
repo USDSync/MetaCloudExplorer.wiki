@@ -20,6 +20,9 @@ webapp-api,App Service,webapp,West US 2,Subscription 1,49.47
 
 These 2 files are used to import data into the MCE and model your Cloud Infrastructure.
 
+Sample Resource Groups File
+Sample All Resources File
+
 Launch the extension and choose "Import Offline Files" 
 Then select the path for your CSV files and Import Data Files.
 
@@ -27,6 +30,8 @@ Then select the path for your CSV files and Import Data Files.
 Accessing historical costs data in Azure requires additional permissions, and processing cost data exports is not currently supported.
 
 Once you have exported your resources file, you can manually add the LMCOST column and enter the cost for each resource.
+LMCOSTS stands for Last Month's Cost of this resource.  You will have to determine/enter this data manually for now.
+
 Look for full, automatic costs integration in a future version of MCE!
 
 
