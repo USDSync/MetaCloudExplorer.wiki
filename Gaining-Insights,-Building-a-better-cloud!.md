@@ -53,6 +53,8 @@ I rest my case, may I present **Meta Cloud Explorer**!! :)
 ### Meta Cloud Explorer Extension in Omniverse!
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/resourcegroups.png)
 
+This is just "a picture" of my Azureverse.  It's really a digital world I can travel around inside, rearrange, re-group, change groupings, costs, layouts and more.  It's an easy way to just see your cloud infrastructure, right now, visually..  it's actually quite cool ;)
+
 MCE even works in Omniverse XR!  Just save your USD scene and open it in Omniverse XR, strap on your VR headset and immerse yourself inside your cloud.  The future is here and it's time you have a tool that lets you quickly understand your cloud infrastructure, costs and resources distribution.
 
 To the Metaverse and beyond! (kinda dumb I know, but it's better than Infinity, heh)
