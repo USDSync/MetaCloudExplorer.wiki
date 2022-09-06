@@ -44,11 +44,7 @@ While the context is obviously a bit different and MCE does not replace these to
 ### Meta Cloud Explorer Extension in Omniverse!
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/resourcegroups.png)
 
-MCE even works with Omniverse XR!  Just save your USD scene and open it in Omniverse XR, strap on your VR headset and immerse yourself inside your cloud.
+MCE even works in Omniverse XR!  Just save your USD scene and open it in Omniverse XR, strap on your VR headset and immerse yourself inside your cloud.  The future is here and it's time you have a tool that lets you quickly understand your cloud infrastructure, costs and resources distribution.
 
-
-
-
-
-
+To the Metaverse and beyond! (kinda dumb I know...)
 
