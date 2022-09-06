@@ -12,6 +12,8 @@ Existing Web based UIs suffer from "focusing on small groups of trees" which mak
 
 There is no shortage of "Infrastructure diagram generation" tools that can produce 2d representations of your cloud infrastructure.  Visio, Lucid and other cloud based diagramming tools help architects manage and understand cloud infrastructure design and architecture.  Many diagrams are still manually maintained and time-consuming. 
 
+### NVIDIA Omniverse and USD Universal Scene Description
+
 Meta Cloud Explorer doesn't replace any of these tools, It's a new tool, a new way to see, understand and experience your cloud infrastructure at scale.
 
 Thanks to the power of NVIDIA's Omniverse, we can now create real-time, photo realistic environments modeled directly from your cloud infrastructure!
@@ -22,6 +24,8 @@ In version 1.0 of Meta Cloud Explorer, we've just began to bridge the gap betwee
 Future versions will let you create infrastructure from template libraries, learn about new architecture techniques and simulate design changes.
 USDSync.com aims to create a SaaS based AzureverseAsAService, where we can host your "Azureverse" live and in sync with your real cloud 24x7.
 No more scene composition and design, USDSync.com can host these resources and keep them in sync automatically.
+
+### The right tool for the right job
 
 Have you ever tried to cleanup your hard drive?  Windows File Explorer suffers from the same problem as the Azure, AWS and GCP UI portals.  You are always in just one folder, or just one group or just one project, it's really hard just to understand the scale of the whole thing!
 
