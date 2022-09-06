@@ -33,7 +33,17 @@ Several Quickstarts have been provided to make scenes composition easier.
 * SYMMETRIC - Builds a Tower X Groups x Y Groups x Z Groups (Default x4-y4-z40)
 * BIN PACKER - No longer uses the Group X, Y, Z settings, instead uses a "bin packing algorithm" to pack non-symmetric the groups together
 
+### Group Overlap
 ** Depending on your data, the quickstarts might not suffice.  Larger infrastructure groupings might require manual design options.
+We run a sanity check prior to rendering to help you cancel a scene render if we detect you might get overlapping planes.
+This normally only happens when using Symmetric planes without enough distance on each axis in the settings.
+
+![Group Overlap warning](https://github.com/USDSync/MetaCloudExplorer/blob/3e919b9548dd0443d06ccdb5480f3595347ef2b7/exts/meta.cloud.explorer.azure/data/resources/MCE-Overlap-warning.png)
+
+In this case, we've detected that your groups will overlap, but you can fix them after rendering if you want.  We give you the option to cancel or proceed.  This way, you can cancel the rendering before it starts creating a mess.  Or let it do it!  It's up to you!
+
+![Group Overlap](https://github.com/USDSync/MetaCloudExplorer/blob/3e919b9548dd0443d06ccdb5480f3595347ef2b7/exts/meta.cloud.explorer.azure/data/resources/overlap.png)
+* A sample image showing the result of overlapping groups.
 
 ### Scene Composition Options
 * Object Scale - A multiplication factor used to increase the size of the groups and the resources created.
