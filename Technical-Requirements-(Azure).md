@@ -4,6 +4,8 @@ Technical Requirements:
 * An Azure account with Infrastructure in it. - https://portal.azure.com
 * Permissions to export Azure data or create a Azure application to connect. (see detailed steps)
 * A desire to explore your Cloud Infrastructure in the Metaverse!
+* Hardware requirements:
 
+![System Requirements](https://github.com/USDSync/MetaCloudExplorer/blob/9ba02d7a504a8053f11f840a889dfd9f897b59ec/exts/meta.cloud.explorer.azure/data/resources/system_requirements.png)
 
 
