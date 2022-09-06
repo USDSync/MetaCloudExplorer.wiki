@@ -4,13 +4,13 @@ If you want to run the MCE without connecting to your Cloud Infrastructure direc
 We need a file with all of the Azure resources you want to model.  
 You can export a file from your Azure account:
 1. Navigate to the All Resources blade in the Azure Portal.
-2. Make sure the following fields are present in your view: NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION
+2. Make sure the following fields are present in your export: **NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION**
 3. Click Export and export the data to CSV.
 
 *COST DATA - Cost data is appended to the All resources file in a new column called "LMCOST"
 sample data snippet:
 
-NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION,LMCOST
+**NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION,LMCOST**
 
 webapp,App Service,webapp,West US 2,Subscription 1,49.47
 
@@ -18,7 +18,7 @@ webapp-api,App Service,webapp,West US 2,Subscription 1,49.47
 
 ### Resource Groups File
 1. Navigate to the Resource Groups blade in the Azure Portal.
-2. Make sure the following fields are present in your view: NAME,SUBSCRIPTION,LOCATION
+2. Make sure the following fields are present in your view: **NAME,SUBSCRIPTION,LOCATION**
 3. Click Export and export the data to CSV.
 
 These 2 files are used to import data into the MCE and model your Cloud Infrastructure.
