@@ -17,6 +17,7 @@ In the future imagine being able to:
 * Enable real-time alerts from Azure APIs to trigger events in your "Azure Verse"
 * Constantly Sync your Azure infrastructure to a hosted USD scene.  AzureVerse-AsAService ?
 * Turn your private Azure Metaverse into a live digital twin of your Azure cloud by integrating live events.
+* Visual graph editing of cloud infrastructure components and dependencies.
 
 Hopefully others will see the vision and can contribute to MCE to help grow to other clouds and new horizons!
 The sky is the limit!  (Hey, aren't skies full of clouds ???)
