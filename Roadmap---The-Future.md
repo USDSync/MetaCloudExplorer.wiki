@@ -5,7 +5,7 @@ The Metaverse is just getting started.  Apple plans to release thier first VR he
 The true power of the metaverse lies in it's ability to let us experience things in new ways.  
 Being able to "See your cloud infrastructure", even go there in VR, helps expand your understanding of the scope of your insfrastructure.
 
-Meta Cloud Explorer is just the beginning!
+### Meta Cloud Explorer is just the beginning!
 
 In the future imagine being able to:
 
