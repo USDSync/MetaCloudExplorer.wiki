@@ -13,6 +13,7 @@ Create a local folder "MCE" in your local Omniverse instance.
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload1.png)
 
 Extract and upload the contents of the archive to your local omniverse://localhost/MCE/
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/release/2022.1.3/exts/meta.cloud.explorer.azure/data/resources/upload2.png)
 
 Select the 3 folders from the archive
