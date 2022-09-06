@@ -23,8 +23,8 @@ webapp-api,App Service,webapp,West US 2,Subscription 1,49.47
 
 These 2 files are used to import data into the MCE and model your Cloud Infrastructure.
 
-Sample Resource Groups File
-Sample All Resources File
+[Sample Resource Groups File](https://github.com/USDSync/MetaCloudExplorer/blob/33144f948edbd9ca977fea94496f5cef427888de/exts/meta.cloud.explorer.azure/data/import/SampleResources_RG.csv)
+[Sample All Resources File](https://github.com/USDSync/MetaCloudExplorer/blob/33144f948edbd9ca977fea94496f5cef427888de/exts/meta.cloud.explorer.azure/data/import/SampleResources_all.csv)
 
 Launch the extension and choose "Import Offline Files" 
 Then select the path for your CSV files and Import Data Files.
