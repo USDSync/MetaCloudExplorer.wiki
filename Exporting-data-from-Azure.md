@@ -1,6 +1,6 @@
 If you want to run the MCE without connecting to your Cloud Infrastructure directly, you will need to export data from Azure into CSV files that the explorer can use to model your infrastructure.  Only 2 files are needed currently.
 
-All Resources File
+### All Resources File
 We need a file with all of the Azure resources you want to model.  
 You can export a file from your Azure account:
 1. Navigate to the All Resources blade in the Azure Portal.
@@ -13,7 +13,7 @@ NAME,TYPE,RESOURCE GROUP,LOCATION,SUBSCRIPTION,LMCOST
 webapp,App Service,webapp,West US 2,Subscription 1,49.47
 webapp-api,App Service,webapp,West US 2,Subscription 1,49.47
 
-Resource Groups File
+### Resource Groups File
 1. Navigate to the Resource Groups blade in the Azure Portal.
 2. Make sure the following fields are present in your view: NAME,SUBSCRIPTION,LOCATION
 3. Click Export and export the data to CSV.
