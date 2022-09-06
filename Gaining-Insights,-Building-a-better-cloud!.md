@@ -13,6 +13,7 @@ Existing Web based UIs suffer from "focusing on small groups of trees" which mak
 There is no shortage of "Infrastructure diagram generation" tools that can produce 2d representations of your cloud infrastructure.  Visio, Lucid Scale and other cloud based diagramming tools help architects manage and understand cloud infrastructure design and architecture.  Many diagrams are still manually maintained and time-consuming. 
 
 Lucid Scale lets you generate a model from your cloud infrastructure like this:
+
 ![Current state of 2D diagrams](https://d15shllkswkct0.cloudfront.net/wp-content/blogs.dir/1/files/2021/10/lucidscale-overview.png)
 
 ### NVIDIA Omniverse and USD Universal Scene Description
