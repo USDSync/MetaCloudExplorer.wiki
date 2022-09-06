@@ -2,7 +2,7 @@ The whole point of Meta Cloud Explorer (MCE) is to let you experience your cloud
 
 A Metaverse is just a 3D space you can customize and share, or even visit it with other people.  The ability to experience a virtual place with others opens up a world of possibility for training, knowledge sharing and helping others to understand technology.   
 
-Cloud Infrastructure 2023 +
+### Cloud Infrastructure 2023 +
 
 Azure, AWS, GCP are massive in reach, with millions of customers, and probably billions of pieces of infrastructure, it's a lot for cloud architect, infrastructure and SRE engineers manage.  Cloud Architects have many tools to help manage the complexity and risk of managing cloud operations, infrastructure and deployments at scale.
 
