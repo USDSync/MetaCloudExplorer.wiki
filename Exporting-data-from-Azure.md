@@ -33,7 +33,9 @@ Then select the path for your CSV files and Import Data Files.
 Accessing historical costs data in Azure requires additional permissions, and processing cost data exports is not currently supported.
 
 Once you have exported your resources file, you can manually add the LMCOST column and enter the cost for each resource.
-LMCOSTS stands for Last Month's Cost of this resource.  You will have to determine/enter this data manually for now.
+"LMCOST" stands for "Last Month's Cost" of this resource.  You will have to determine/enter this data manually for now.
+
+Just entering the Last month cost for each resource is enough for us to aggregate costs across location, group, subscriptions and types!
 
 Look for full, automatic costs integration in a future version of MCE!
 
