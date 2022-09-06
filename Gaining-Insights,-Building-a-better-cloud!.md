@@ -1,4 +1,6 @@
-The whole point of MCE is to let you experience your cloud infrastructure in a new way.  The Metaverse is here, it mean a lot of different things, but one of the key tenants of the Metaverse is to be able to experience new things, or to experience existing things in a different or new context.
+The whole point of MCE is to let you experience your cloud infrastructure in a new way.  The Metaverse is here, it means a lot of different things, but one of the key tenants of the Metaverse is to be able to experience new things, or to experience existing things in a different or new contexts.
+
+A Metaverse is just a 3D space you can customize and share, or even visit it with other people.  The ability to experience a virtual place with others opens up a world of possibility for training, knowledge sharing and helping others to understand technology.   
 
 Azure, AWS, GCP are massive in reach, with millions of customers, and probably billions of pieces of infrastructure, it's a lot to manage.
 Cloud Architects have many tools to help manage the complexity and risk of managing cloud operations, infrastructure and deployments at scale.
@@ -12,8 +14,13 @@ There is no shortage of "Infrastructure diagram generation" tools that can produ
 Meta Cloud Explorer doesn't replace any of these tools.  It is a new tool, a new way to see and understand your cloud infrastructure at scale.
 
 Thanks to the power of NVIDIA's Omniverse, we can now create a real-time, photo realistic, environment, modeled directly from your cloud infrastructure!
+As Meta Cloud Explorer matures, it will help you travel through time, see infrastructure differences and configurations in new ways.
 
 In version 1.0 of Meta Cloud Explorer, we've just began to bridge the gap between cloud infrastructure and the metaverse.  There is so much that can be done in this new context!  v1.0 provides a read-only view of your cloud infrastructure and gives you an easy to use toolbox to create a simulated world that represents your cloud.
+
+Future versions will let you create infrastructure from template libraries, learn about new architecture techniques and simulate design changes.
+USDSync.com aims to create a SaaS based AzureverseAsAService, where we can host your "Azureverse" live and in sync with your real cloud 24x7.
+No more scene composition and design, USDSync.com can host these resources and keep them in sync automatically.
 
 Look at the difference between looking at your infrastructure in Azure, AWS or GCP, vs looking at it in MCE!
 While the context is obviously a bit different and MCE does not replace these tools at all, you can immediately gain insight!
@@ -27,6 +34,7 @@ While the context is obviously a bit different and MCE does not replace these to
 ### MCE Extension in Omniverse
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0f864116d2b2ea3e65532fdf9f1b7105e79158ab/exts/meta.cloud.explorer.azure/data/resources/resourcegroups.png)
 
+MCE even works with Omniverse XR!  Just save your USD scene and open it in Omniverse XR, strap on your VR headset and immerse yourself inside your cloud.
 
 
 
