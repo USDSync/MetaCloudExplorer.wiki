@@ -1,7 +1,7 @@
 **Meta Cloud Explorer (MCE)** is a revolutionary new way to explore your cloud infrastructure.  
 Just install the extension in NVIDIA Omniverse Code, connect to your Azure infrastructure and explore your cloud in your own private Metaverse!  
 
-It's really that easy!
+Thanks to the power of Omniverse & USD, it's really that easy! 
 
 This wiki outlines the things you need to be most successful with MCE.  
 
