@@ -1,9 +1,9 @@
 ### What does the future hold?
 
-The Metaverse is just getting started.  Apple plans to release thier first VR headset very soon, Meta is about to release thier new Oculus headset.
+The Metaverse is just getting started.  Apple plans to release thier first VR headset very soon, Meta is about to release thier new Oculus headset.  It's means the number of metaverses is going to grow and become more accessible to everyone!
 
 The true power of the metaverse lies in it's ability to let us experience things in new ways.  
-Being able to "See your cloud infrastructure", even go there in VR, helps expand your understanding of the scope of your insfrastructure.
+Being able to "See your cloud infrastructure", even go there in VR, helps expand your understanding of the scope of your infrastructure.
 
 ### Meta Cloud Explorer is just the beginning!
 
