@@ -14,7 +14,7 @@ This wiki outlines the things you need to be most successful with MCE.
 * [Install the 3D icons](https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-MCE-resources-locally)
 * [Installing the Extension](https://github.com/USDSync/MetaCloudExplorer/wiki/Installing-the-Extension)
 ### Configuration
-* Connecting to Azure
+* [Connecting Live to Azure](https://github.com/USDSync/MetaCloudExplorer/wiki/Connecting-Live-to-Azure)
 * Importing Data from files
 ### Usage
 * Extension Usage
