@@ -54,6 +54,8 @@ The image defaults:
 You can update these images by choosing your own, Select 3 different background images to use for the groups:
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/1701522712d043c97980cb013f5fd46fa031da33/exts/meta.cloud.explorer.azure/data/resources/mce_ui_choose_bg_images.png)
 
+### Cost Thresholds
+
 Low, Medium and High costs are set in code to <$500 Low, < $1500 Mid and > $1500 High - in a future version this will become configurable.  
 
 You can also change the cost thresholds used in the code:
