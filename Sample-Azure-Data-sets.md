@@ -5,14 +5,18 @@ Once the Extension is loaded and docked, open the "Import Offline Files" section
 ![Sample File loading buttons](https://github.com/USDSync/MetaCloudExplorer/blob/e77309b2973f0cd74ac0d1f307ac215b37eefa12/exts/meta.cloud.explorer.azure/data/resources/mce_ui_samplefiles.png)
 
 ## Load Shapes Library
+Sample data with each custom icon shown in it's own group
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/6e13c06baa9c686118dd5fab1daa97e40a6642e3/exts/meta.cloud.explorer.azure/data/resources/mce_ui_shapes_groups.png)
 
 ## Load Small Company
 A small company dataset with 50-60 resources and an observation deck!
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0af859870f9f26ab60f8e920466b9867fd6e0fc5/exts/meta.cloud.explorer.azure/data/resources/mce_ui_small_groups.png)
 
 ## Load Large Company
 A larger company with about 1100 resources and 200 groups.
+
 ![](https://github.com/USDSync/MetaCloudExplorer/blob/0af859870f9f26ab60f8e920466b9867fd6e0fc5/exts/meta.cloud.explorer.azure/data/resources/mce_large_groups.png)
 
 ## The Observation Deck!
