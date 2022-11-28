@@ -29,7 +29,7 @@ Change the path to match your local python instance /lib/site-packages.
 
 Thats it! Enable the extension in Omniverse, If the Extension Enable button turns green with no errors then MCE is loaded. Go to -> Window -> Meta Cloud Explorer" This will launch the extension UI which you can dock somewhere and start exploring the sample data sets or your own Azure environment! 
 
-
+![image](https://user-images.githubusercontent.com/110882306/204203158-1fe00172-f630-470e-b934-eae61959d5f9.png)
 
 
 
