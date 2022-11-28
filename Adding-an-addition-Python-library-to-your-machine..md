@@ -13,8 +13,10 @@ Instructions on how to do that if you need them: https://www.howtogeek.com/78721
 
 3. Go to a Command prompt and install the Azure libraries by running these commands:
 `d:\python37\python.exe -m pip install typing-extensions`
+
 `d:\python37\python.exe -m pip install azure-identity`
-`d:\python37\python.exe -m pip install azure-mgmt-resource
+
+`d:\python37\python.exe -m pip install azure-mgmt-resource`
 
 4. We are done installing the needed libraries, you can verify the install by running `pip list`
 ![image](https://user-images.githubusercontent.com/110882306/204202594-aae75504-4067-442f-a050-71c0a5dcef90.png)
