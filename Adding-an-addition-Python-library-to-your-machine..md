@@ -18,9 +18,12 @@ Instructions on how to do that if you need them: https://www.howtogeek.com/78721
 3. Go to a Command prompt and install the Azure libraries by running these commands:
 `d:\python37\python.exe -m pip install typing-extensions`
 `d:\python37\python.exe -m pip install azure-identity`
-`d:\python37\python.exe -m pip install azure-resource`
+`d:\python37\python.exe -m pip install azure-mgmt-resource
 
-4. If you used a path other than D:\Python37, Edit the Meta Cloud Explorer extension:
+4. We are done installing the needed libraries, you can verify the install by running `pip list`
+![image](https://user-images.githubusercontent.com/110882306/204202594-aae75504-4067-442f-a050-71c0a5dcef90.png)
+
+5. If you used a path other than D:\Python37, Edit the Meta Cloud Explorer extension:
 Change the path to match your local python instance /lib/site-packages.
 ![image](https://user-images.githubusercontent.com/110882306/204201903-a6b2bb88-150c-4ef1-ae05-142c18089001.png)
 
