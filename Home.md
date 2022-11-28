@@ -5,7 +5,7 @@ Thanks to the power of Omniverse & USD, it's really that easy!
 
 This wiki outlines the things you need to be most successful with MCE.  
 
-* [Hardware/Software Requirements](https://github.com/USDSync/MetaCloudExplorer/wiki/Technical-Requirements-(Azure))
+* [Hardware/Software Requirements](https://github.com/USDSync/MetaCloudExplorer/wiki/Software---Hardware-Requirements)
 
 ### Versions
 * [MCE 2021.1.1](https://github.com/USDSync/MetaCloudExplorer/wiki/MCE-version-2022.1.1)
