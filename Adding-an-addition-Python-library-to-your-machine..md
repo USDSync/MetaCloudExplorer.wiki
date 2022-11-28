@@ -12,6 +12,7 @@ https://www.python.org/downloads/release/python-370/
 Instructions on how to do that if you need them: https://www.howtogeek.com/787217/how-to-edit-environment-variables-on-windows-10-or-11/
 
 3. Go to a Command prompt and install the Azure libraries by running these commands:
+
 `d:\python37\python.exe -m pip install typing-extensions`
 
 `d:\python37\python.exe -m pip install azure-identity`
