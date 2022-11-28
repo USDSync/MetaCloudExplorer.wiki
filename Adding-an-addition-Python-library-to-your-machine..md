@@ -18,6 +18,7 @@ Instructions on how to do that if you need them: https://www.howtogeek.com/78721
 
 4. We are done installing the needed libraries, you can verify the install by running `pip list`
 ![image](https://user-images.githubusercontent.com/110882306/204202594-aae75504-4067-442f-a050-71c0a5dcef90.png)
+
 You will probably have newer azure libraries than the versions listed here, thats OK!
 
 5. If you used a path other than D:\Python37, Edit the Meta Cloud Explorer extension:
