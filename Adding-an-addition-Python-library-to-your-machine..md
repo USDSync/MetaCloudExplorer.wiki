@@ -4,10 +4,6 @@ When running as an extension inside of Omniverse Code, The Azure SDK doesn't loa
 
 Python however, is quite flexible and allows you to add libraries from another local python installed instance.  Here we can easily install the libraries we need and include this library in Omniverse Code or Create to make Meta Cloud Explorer work correctly with a live Azure connection via the SDK.
 
-This problem can be solved by developing an Omniverse Kit based application footprint for Meta Cloud Explorer, vs an extension in Code or Create.
-Until a Kit App is developed, you can use the following steps to "work around" the library issues.
-
-
 1. Install python 3.7 to a local folder on your computer.  I installed it on my secondary drive under D:\Python37
 https://www.python.org/downloads/release/python-370/
 ![image](https://user-images.githubusercontent.com/110882306/204199644-e82d671c-5f45-472e-89d1-28b2bfb76a9f.png)
@@ -32,5 +28,7 @@ Thats it! Enable the extension in Omniverse, If the Extension Enable button turn
 ![image](https://user-images.githubusercontent.com/110882306/204203158-1fe00172-f630-470e-b934-eae61959d5f9.png)
 
 
+This issue can be resolved if USDSync develops an Omniverse Kit based application for Meta Cloud Explorer, vs an extension inside Code or Create.
+Until we develop a Kit App, you can use the following steps to "work around" the library issues between.
 
 
